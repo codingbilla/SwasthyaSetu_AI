@@ -1,0 +1,386 @@
+body {
+  background: #f5f8fb;
+  color: #172033;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+/* ============================= */
+/* HEADER WITH LOGO */
+/* ============================= */
+
+.app-header {
+  background: linear-gradient(135deg, #f8fffe, #eefaf8);
+  border-bottom: 1px solid #dbe7e5;
+  box-shadow: 0 4px 18px rgba(15, 63, 103, 0.06);
+}
+
+.app-logo {
+  width: 105px;
+  height: 105px;
+  object-fit: contain;
+  border-radius: 18px;
+  background: #ffffff;
+  padding: 6px;
+  box-shadow: 0 8px 22px rgba(15, 63, 103, 0.08);
+}
+
+.app-title {
+  font-size: 2.1rem;
+  color: #083b66;
+  letter-spacing: -0.5px;
+}
+
+.app-tagline {
+  font-size: 1rem;
+  color: #334155;
+}
+
+.header-tech-box {
+  max-width: 470px;
+}
+
+.header-badge {
+  background: #e6f7f4;
+  color: #0f766e;
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: 14px;
+  border: 1px solid rgba(15, 118, 110, 0.15);
+  box-shadow: 0 6px 18px rgba(15, 118, 110, 0.08);
+}
+
+.header-tech-line {
+  font-size: 12.5px;
+  color: #475569;
+  font-weight: 600;
+  letter-spacing: 0.1px;
+}
+
+/* ============================= */
+/* OLD HERO SUPPORT */
+/* ============================= */
+
+.hero-section {
+  background: radial-gradient(
+      circle at top left,
+      rgba(255, 255, 255, 0.22),
+      transparent 30%
+    ),
+    linear-gradient(135deg, #0f766e, #0f3f67);
+}
+
+.hero-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ============================= */
+/* TABS */
+/* ============================= */
+
+.tab-card {
+  background: white;
+  border-radius: 22px;
+  box-shadow: 0 10px 30px rgba(15, 63, 103, 0.08);
+}
+
+.tab-button {
+  width: 100%;
+  border: none;
+  border-radius: 18px;
+  background: #f1f5f9;
+  color: #334155;
+  padding: 16px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: 0.2s ease-in-out;
+}
+
+.tab-button:hover {
+  background: #e2e8f0;
+  transform: translateY(-1px);
+}
+
+.tab-button.active {
+  background: #0f766e;
+  color: white;
+  box-shadow: 0 8px 20px rgba(15, 118, 110, 0.18);
+}
+
+/* ============================= */
+/* CARDS + FORMS */
+/* ============================= */
+
+.card {
+  border-radius: 24px;
+}
+
+.form-label {
+  color: #111827;
+}
+
+.form-control,
+.form-select {
+  border-radius: 14px;
+  padding: 12px 14px;
+  border: 1px solid #d8e0e8;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #0f766e;
+  box-shadow: 0 0 0 0.18rem rgba(15, 118, 110, 0.16);
+}
+
+textarea.form-control {
+  min-height: 120px;
+}
+
+.btn-primary {
+  background: #0f766e;
+  border-color: #0f766e;
+  border-radius: 16px;
+  font-weight: 800;
+  padding: 13px 18px;
+}
+
+.btn-primary:hover {
+  background: #115e59;
+  border-color: #115e59;
+}
+
+.btn-primary:disabled {
+  background: #64748b;
+  border-color: #64748b;
+}
+
+/* ============================= */
+/* RESULT CARD */
+/* ============================= */
+
+.result-card {
+  border-radius: 24px;
+}
+
+.summary-box {
+  background: #eefdfb;
+  border-left: 5px solid #0f766e;
+  padding: 18px;
+  border-radius: 16px;
+}
+
+.result-section {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  padding: 18px;
+  border-radius: 16px;
+  margin-top: 16px;
+}
+
+.result-section ul {
+  padding-left: 22px;
+}
+
+.result-section li {
+  line-height: 1.65;
+}
+
+.doctor-warning {
+  background: #fff7ed;
+  border-left: 5px solid #f97316;
+  padding: 18px;
+  border-radius: 16px;
+}
+
+.hinglish-box {
+  background: #eff6ff;
+  border-left: 5px solid #2563eb;
+  padding: 18px;
+  border-radius: 16px;
+}
+
+.detailed-answer-box {
+  background: #f8fafc;
+  border-left: 5px solid #0f766e;
+  padding: 22px;
+  border-radius: 16px;
+  line-height: 1.8;
+}
+
+.detailed-answer-text {
+  white-space: pre-line;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* ============================= */
+/* EMERGENCY */
+/* ============================= */
+
+.emergency-alert {
+  border-radius: 22px;
+  padding: 22px;
+}
+
+.raw-output {
+  background: #0f172a;
+  color: #d1d5db;
+  padding: 16px;
+  border-radius: 14px;
+  white-space: pre-wrap;
+}
+
+/* ============================= */
+/* AWARD ARCHITECTURE */
+/* ============================= */
+
+.award-card {
+  background: white;
+  border-radius: 22px;
+  padding: 22px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(15, 63, 103, 0.08);
+  border: 1px solid #e5e7eb;
+  transition: 0.2s ease-in-out;
+}
+
+.award-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 36px rgba(15, 63, 103, 0.12);
+}
+
+.award-icon {
+  width: 54px;
+  height: 54px;
+  border-radius: 18px;
+  background: #eefdfb;
+  color: #0f766e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+}
+
+/* ============================= */
+/* FOOTER */
+/* ============================= */
+
+.footer-section {
+  background: white;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+
+@media (max-width: 992px) {
+  .app-logo {
+    width: 92px;
+    height: 92px;
+  }
+
+  .app-title {
+    font-size: 1.85rem;
+  }
+
+  .header-badge {
+    font-size: 13px;
+    padding: 9px 14px;
+  }
+
+  .header-tech-box {
+    max-width: 430px;
+  }
+
+  .header-tech-line {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .app-logo {
+    width: 82px;
+    height: 82px;
+  }
+
+  .app-title {
+    font-size: 1.6rem;
+    text-align: center;
+  }
+
+  .app-tagline {
+    text-align: center;
+    font-size: 0.95rem;
+  }
+
+  .header-tech-box {
+    max-width: 100%;
+  }
+
+  .header-badge {
+    font-size: 12px;
+    padding: 8px 12px;
+  }
+
+  .header-tech-line {
+    text-align: center;
+    font-size: 11.5px;
+    padding: 0 10px;
+  }
+
+  .tab-button {
+    padding: 14px;
+  }
+
+  .card-body {
+    padding: 22px !important;
+  }
+
+  .summary-box,
+  .result-section,
+  .doctor-warning,
+  .hinglish-box,
+  .detailed-answer-box {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-logo {
+    width: 74px;
+    height: 74px;
+  }
+
+  .app-title {
+    font-size: 1.4rem;
+  }
+
+  .app-tagline {
+    font-size: 0.88rem;
+  }
+
+  .header-badge {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .header-tech-line {
+    font-size: 11px;
+  }
+
+  main.container {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+}
